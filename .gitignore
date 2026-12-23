@@ -1,0 +1,22 @@
+# Sources: often copyrighted, never committed
+raw/
+books/
+# Reader output waiting for the merge pass
+staging/
+
+# Obsidian per-user state
+wiki/.obsidian/workspace*.json
+wiki/.obsidian/cache
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Search index and embedding model
+.cache/
+
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

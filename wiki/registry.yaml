@@ -1,0 +1,5 @@
+# Canonical concepts and their aliases. The dedup key for study; see docs/design.md §6.
+# Only the merge pass edits this file. Entries with `seed: true` come from a book index and have no node yet;
+# the merge pass turns used seeds into concepts and removes unused ones.
+
+{}
